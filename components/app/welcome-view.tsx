@@ -48,7 +48,7 @@ export const WelcomeView = ({
           <a
             target="_blank"
             rel="noopener noreferrer"
-            href="https://docs.livekit.io/agents/start/voice-ai/"
+            href="https://loopfreight.io/"
             className="underline"
           >
             Voice AI quickstart
